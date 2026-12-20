@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDSA PowerPulse — Staff and Control Pannel</title>
+  <link rel="stylesheet" href="CSS/staff and control.css">
+</head>
+<body>
+  <div class="alert-banner">STAFF OPERATIONS MODE — Role-Based Control • All Broadcasts &amp; Replies Recorded in Immutable Audit Log</div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">⚡</span><span class="brand-name">EDSA PowerPulse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="payment.html">Payments</a></li>
+        <li><a href="grid and maintenance.html">Grid and maintenance</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        <li><a href="staff and control.html" class="btn-staff active">Staff and Control Pannel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>EDSA Staff Control Panel</h1>
+      <p>Broadcast 15-minute cut-off and 2-minute surge warnings, answer in-site tickets, verify payments &amp; audit logs.</p>
+    </div>
+  </section>
+
+  <main class="container section">
+    <div class="cards-2">
+      <article class="media-card">
+        <img src="images/img4.jpeg" alt="Grid control console showing live feeder telemetry">
+        <div class="card-body"><p><strong>Grid Control Console — Live Feeder Telemetry</strong></p></div>
+      </article>
+      <article class="media-card">
+        <img src="images/img1.jpeg" alt="EDSA HQ operations and substation guide">
+        <div class="card-body"><p><strong>EDSA HQ Operations &amp; Substation Dispatch Hub</strong></p></div>
+      </article>
+    </div>
+
+    <div class="cards-2 mt-lg">
+      <form class="panel-card" id="broadcastForm">
+        <h2>Broadcast In-Site Grid Alert</h2>
+        <label for="targetFeeder">Target Feeder / Zone</label>
+        <input type="text" id="targetFeeder" value="Lumley &amp; Aberdeen Feeders (LMA-007)">
+
+        <label for="alertType">Alert Type</label>
+        <input type="text" id="alertType" value="15-Minute Pre-Outage Cut-Off Warning">
+
+        <label for="bannerMsg">Banner &amp; Notification Message</label>
+        <textarea id="bannerMsg" rows="3">Scheduled load-rationing in 15 mins. Unplug sensitive appliances. Tier 1 Hospital Shield remains active on standby line.</textarea>
+
+        <div class="btn-row">
+          <button type="submit" class="btn-amber">Publish to Website Now</button>
+          <button type="button" class="btn-green" id="surgeBtn">Send 2-Min Surge Guard</button>
+        </div>
+        <p class="small-note" id="broadcastStatus">Updates top banner, saved-zone feeds, and browser notifications immediately.</p>
+      </form>
+
+      <section class="panel-card">
+        <h2>Incoming In-Site Tickets &amp; Faults (SLA Queue)</h2>
+        <div class="queue-item border-red">
+          <strong>#PP-2026-0418 • "Why Is My Light Off?" (Congo Cross)</strong>
+          <p class="text-red">SLA Timer: 14m remaining • Priority: High</p>
+          <button type="button" class="btn-primary reply-ticket" data-ticket="#PP-2026-0418">Post In-Site Reply</button>
+        </div>
+        <div class="queue-item border-amber">
+          <strong>#FLT-2026-0912 • Sparking Pole (Wilkinson Rd — 14 Confirms)</strong>
+          <p class="muted">Crowd-Verified Hazard • Dispatch: Crew En Route</p>
+          <button type="button" class="btn-amber reply-ticket" data-ticket="#FLT-2026-0912">Update &amp; Notify</button>
+        </div>
+        <div class="queue-item border-green">
+          <strong>#CNT-2026-0194 • Contact Inquiry (Shared Meter Info)</strong>
+          <p class="muted">Status: Replied In-Site • Logged to Audit Trail</p>
+          <p class="small-note">Payment Verification Queue: 3 Orange Money / AfriMoney items ready for review.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="audit-card mt-lg">
+      <h2>Immutable Operator Audit Log (Append-Only Record)</h2>
+      <ul class="audit-list" id="auditList">
+        <li>[12:41:08 GMT] OP_KROMA_04 (Grid Dispatcher) -&gt; Replied to Ticket #PP-2026-0418 (Congo Cross feeder overload)</li>
+        <li>[12:35:40 GMT] OP_KROMA_04 (Grid Dispatcher) -&gt; Broadcast 15-Min Cut-Off Warning on Feeder LMA-007</li>
+        <li>[12:18:12 GMT] OP_BILL_09 (Revenue Officer) -&gt; Verified Token Receipt #RCP-2026-88412 (250.00 SLE)</li>
+        <li>[11:54:02 GMT] SYS_GUARD (Automated Rule) -&gt; Tier 1 Hospital Shield check passed (Connaught &amp; Ola During)</li>
+      </ul>
+      <p class="audit-note">Integrity Lock Active: Entries cannot be edited or deleted by operators; full accountability for EDSA &amp; capstone review.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand"><span class="brand-icon" aria-hidden="true">⚡</span><span>EDSA PowerPulse</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a> • <a href="features.html">Features</a> • <a href="payment.html">Payments</a> •
+        <a href="grid and maintenance.html">Grid and maintenance</a> • <a href="contact.html">Contacts</a> •
+        <a href="staff and control.html">Staff and Control Pannel</a>
+      </div>
+      <p class="footer-copy">Platform Powered by EDSA ICT. Developed by Students of Limkokwing, DIT1101 GROUP 4 — Capstone Project.</p>
+    </div>
+  </footer>
+  <script src="Javascript/staff and control.js"></script>
+</body>
+</html>

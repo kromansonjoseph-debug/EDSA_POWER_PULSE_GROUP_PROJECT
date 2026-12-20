@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDSA PowerPulse — Grid and maintenance</title>
+  <link rel="stylesheet" href="CSS/grid and maintenance.css">
+</head>
+<body>
+  <div class="alert-banner alert-green">LIVE GRID &amp; TWO-WAY IN-SITE DESK — Ask "Why Is My Light Off?", Confirm Street Faults &amp; Read Staff Replies</div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">⚡</span><span class="brand-name">EDSA PowerPulse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="payment.html">Payments</a></li>
+        <li><a href="grid and maintenance.html" class="active">Grid and maintenance</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        <li><a href="staff and control.html" class="btn-staff">Staff and Control Pannel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Grid Rationing, Outage Desk &amp; Street Faults</h1>
+      <p>Real-time feeder schedules, Freetown dispatch monitoring, crowd-confirmed hazards &amp; two-way outage replies.</p>
+    </div>
+  </section>
+
+  <main class="container section">
+    <div class="cards-2">
+      <article class="media-card">
+        <img src="images/img4.jpeg" alt="EDSA National Grid Dispatch Room">
+        <div class="card-body"><p><strong>EDSA National Grid Dispatch Room — Live Feeder Monitoring</strong></p></div>
+      </article>
+      <article class="media-card">
+        <img src="images/img9.jpeg" alt="Field technician servicing Freetown transformer">
+        <div class="card-body"><p><strong>Rapid Field Response — Freetown Transformer &amp; Line Crews</strong></p></div>
+      </article>
+    </div>
+
+    <section class="panel-card mt-lg">
+      <h2>Active Feeder Rationing &amp; Maintenance Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feeder / Zone</th>
+              <th>Priority Tier</th>
+              <th>Today's Supply Window</th>
+              <th>Live Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Wilberforce / Hill Station (WBH-003)</strong></td>
+              <td>Tier 1 / Tier 4</td>
+              <td>18:00 – 00:00 GMT</td>
+              <td class="status-ok">● POWER ACTIVE (Stable)</td>
+            </tr>
+            <tr>
+              <td><strong>Lumley &amp; Aberdeen Feeder (LMA-007)</strong></td>
+              <td>Tier 3 / Tier 4</td>
+              <td>12:00 – 13:45 GMT</td>
+              <td class="status-warn">▲ 15-Min Pre-Outage Warning</td>
+            </tr>
+            <tr>
+              <td><strong>Kissy / Wellington (KSY-012)</strong></td>
+              <td>Tier 3 / Tier 4</td>
+              <td>20:00 – 02:00 GMT</td>
+              <td class="status-info">◷ Scheduled Rotation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="cards-2 mt-lg">
+      <form class="panel-card" id="outageForm">
+        <h2>"Why Is My Light Off?" Two-Way In-Site Desk</h2>
+        <p class="muted">Ask directly inside the portal and receive an official staff response.</p>
+        <label for="meterZone">Neighborhood / Meter Number</label>
+        <input type="text" id="meterZone" value="Congo Cross / Meter 04-8821-1042-1" required>
+        <label for="outageMsg">Your Message to EDSA Dispatch</label>
+        <textarea id="outageMsg" rows="3" required>My meter has units left, but power went off 20 mins ago without notice.</textarea>
+        <button type="submit" class="btn-primary full-btn">Submit Outage Inquiry &amp; Generate Ticket ID</button>
+        <div class="ticket-box" id="ticketBox">
+          <strong>Ticket #PP-2026-0418 • Status: Answered In-Site</strong>
+          <p>You: Why is Congo Cross off while Wilberforce has power?</p>
+          <div class="reply-box">
+            <strong>EDSA Control Desk (Official In-Site Reply • 12:41 GMT):</strong>
+            Feeder CCX-002 tripped on overload protection. Crew isolated faulty branch; 2-min surge guard active before re-energization at ~13:05 GMT.
+          </div>
+        </div>
+      </form>
+
+      <div class="side-stack">
+        <section class="panel-card">
+          <h2>Crowd-Confirmed Street Faults &amp; Meter Checkups</h2>
+          <p class="muted">Confirm nearby hazards so crews prioritize verified faults.</p>
+          <div class="fault-item">
+            <div>
+              <strong>Sparking Pole / Line Sag — Wilkinson Road Junction</strong>
+              <p class="muted">Reported 18m ago • Confirmed by <span id="faultCount1">14</span> neighbors on this feeder</p>
+            </div>
+            <div class="fault-actions">
+              <button type="button" class="btn-amber" id="confirmFault1">+ Confirm This Fault</button>
+              <span class="status-ok">✓ Dispatched to Field Team</span>
+            </div>
+          </div>
+          <div class="fault-item">
+            <div>
+              <strong>Transformer Hum / Voltage Fluctuation — Kissy Bye-Pass</strong>
+              <p class="muted">Reported 42m ago • Confirmed by <span id="faultCount2">9</span> neighbors</p>
+            </div>
+            <button type="button" class="btn-primary" id="confirmFault2">+ Confirm This Fault</button>
+          </div>
+        </section>
+
+        <section class="panel-card">
+          <h3>Meter Checkup, Discrepancy &amp; Repair Booking</h3>
+          <p class="muted">Last Routine Checkup: 14 Jan 2026 | Meter Entry / Unit Check. Request an inspection ticket inside the portal with live tracking.</p>
+          <button type="button" class="btn-dark" id="bookCheckupBtn">Schedule Meter Checkup</button>
+          <p class="status-ok hidden" id="checkupStatus">Inspection ticket booked inside portal.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand"><span class="brand-icon" aria-hidden="true">⚡</span><span>EDSA PowerPulse</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a> • <a href="features.html">Features</a> • <a href="payment.html">Payments</a> •
+        <a href="grid and maintenance.html">Grid and maintenance</a> • <a href="contact.html">Contacts</a> •
+        <a href="staff and control.html">Staff and Control Pannel</a>
+      </div>
+      <p class="footer-copy">Platform Powered by EDSA ICT. Developed by Students of Limkokwing, DIT1101 GROUP 4 — Capstone Project.</p>
+    </div>
+  </footer>
+  <script src="Javascript/grid and maintenance.js"></script>
+</body>
+</html>

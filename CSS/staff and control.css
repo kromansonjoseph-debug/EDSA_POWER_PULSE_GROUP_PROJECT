@@ -1,0 +1,16 @@
+@import url("contact.css");
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.btn-green { background: var(--green); color: #fff; border: none; padding: 0.65rem 1rem; border-radius: 8px; font-weight: 700; cursor: pointer; }
+
+.queue-item { border-radius: 10px; padding: 0.9rem; background: #f8fafc; display: flex; flex-direction: column; gap: 0.35rem; }
+.border-red { border-left: 4px solid #dc2626; }
+.border-amber { border-left: 4px solid var(--amber); }
+.border-green { border-left: 4px solid var(--green); }
+.text-red { color: #dc2626; font-size: 0.85rem; font-weight: 600; }
+.reply-ticket { width: fit-content; }
+
+.audit-card { background: var(--navy); color: #e2e8f0; border-radius: var(--radius); padding: 1.5rem; box-shadow: var(--shadow); }
+.audit-card h2 { color: #fff; margin-bottom: 0.85rem; }
+.audit-list { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.84rem; color: #93c5fd; }
+.audit-note { margin-top: 1rem; font-size: 0.8rem; color: #94a3b8; }
