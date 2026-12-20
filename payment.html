@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDSA PowerPulse — Payments</title>
+  <link rel="stylesheet" href="CSS/payment.css">
+</head>
+<body>
+  <div class="alert-banner alert-green">PAY YOUR WAY — Orange Money (*144#), AfriMoney (*161#) &amp; Bank Transfer with Instant In-Site Receipts</div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">⚡</span><span class="brand-name">EDSA PowerPulse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="payment.html" class="active">Payments</a></li>
+        <li><a href="grid and maintenance.html">Grid and maintenance</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        <li><a href="staff and control.html" class="btn-staff">Staff and Control Pannel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Meter Payments, Mobile Money &amp; Receipt Vault</h1>
+      <p>Choose Orange Money, AfriMoney, or Bank Transfer—and follow the 3-step guide from meter purchase to power-on.</p>
+    </div>
+  </section>
+
+  <main class="container section">
+    <div class="cards-2">
+      <article class="media-card">
+        <img src="images/img6.jpeg" alt="Supported payment channels: Orange Money, AfriMoney, Bank Transfer">
+        <div class="card-body">
+          <p><strong>Supported Payment Channels:</strong> Orange Money • AfriMoney • Bank Transfer</p>
+        </div>
+      </article>
+      <article class="media-card">
+        <img src="images/img8.jpeg" alt="Orange Money token confirmation held next to wall meter">
+        <div class="card-body">
+          <p><strong>How It Works:</strong> 1. Buy Meter → 2. Install on Wall → 3. Top Up &amp; Smile</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="payment-grid mt-lg">
+      <form class="panel-card" id="paymentForm" action="https://formspree.io/f/mnpvgvdy" method="POST">
+        <h2>Prepaid Meter Top-Up (SLE)</h2>
+        <span class="field-label">Select Payment Method</span>
+        <div class="method-group" id="methodGroup">
+          <button type="button" class="method-btn active" data-method="Orange Money">Orange Money<small>Dial *144# / Web</small></button>
+          <button type="button" class="method-btn" data-method="AfriMoney">AfriMoney<small>Dial *161# / App</small></button>
+          <button type="button" class="method-btn" data-method="Bank Transfer">Bank Transfer<small>SL Commercial / RCB</small></button>
+        </div>
+
+        <input type="hidden" name="payment_method" id="paymentMethodInput" value="Orange Money">
+        <input type="hidden" name="order_id" id="orderIdInput" value="">
+        <input type="hidden" name="sts_token" id="stsTokenInput" value="">
+        <input type="hidden" name="receipt_id" id="receiptIdInput" value="">
+
+        <label for="meterNumber">11-Digit Meter Number</label>
+        <input type="text" id="meterNumber" name="meter_number" value="04-2198-4410-9" required>
+
+        <label for="topupAmount">Top-Up Amount (SLE)</label>
+        <input type="number" id="topupAmount" name="topup_amount" value="250.00" step="0.01" min="5" required>
+
+        <label for="walletRef">Wallet / Bank Reference Number</label>
+        <input type="text" id="walletRef" name="wallet_ref" value="OM-2026-994812 (Orange Money Verified)" required>
+
+        <div class="sandbox-bar">
+          <label class="sandbox-toggle" for="sandboxApiToggle">
+            <input type="checkbox" id="sandboxApiToggle" checked>
+            <span>Orange Sandbox API Mode</span>
+          </label>
+          <input type="url" id="sandboxProxyUrl" placeholder="Optional backend proxy (e.g. http://localhost:3000/api/orange/sandbox-payment)">
+        </div>
+
+        <button type="submit" class="btn-primary full-btn">Generate &amp; Save 20-Digit STS Token Inside Portal</button>
+        <p class="small-note" id="formspreeStatus">Idempotent transaction lock prevents duplicate charges; receipt saves automatically to Vault &amp; dispatches via Formspree.</p>
+      </form>
+
+      <div class="side-stack">
+        <aside class="vault-card">
+          <h2>Token &amp; Receipt Vault (Latest Saved)</h2>
+          <p class="muted" id="vaultMeta">Meter: 04-2198-4410-9 | Paid: 250.00 SLE via Orange Money</p>
+          <div class="token-box" id="stsTokenBox">4829 - 9104 - 5521 - 8034 - 1920</div>
+          <p class="small-note" id="receiptMeta">Receipt ID: RCP-2026-88412 • Status: VERIFIED IN-SITE<br>Units Credited: 118.4 kWh • Application ID: MTR-SUB-309 (Dispatched)</p>
+          <button type="button" class="btn-dark" id="toggleHistoryBtn">View Full Receipt History</button>
+          <ul class="history-list hidden" id="historyList">
+            <li>RCP-2026-88412 — 250.00 SLE (Orange Money)</li>
+            <li>RCP-2026-87901 — 150.00 SLE (AfriMoney)</li>
+          </ul>
+        </aside>
+
+        <article class="media-card">
+          <img src="images/img1.jpeg" alt="3-step meter registration and top-up guide">
+          <div class="card-body">
+            <p><strong>Instant Token Confirmation Next to Your Wall Meter</strong></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand"><span class="brand-icon" aria-hidden="true">⚡</span><span>EDSA PowerPulse</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a> • <a href="features.html">Features</a> • <a href="payment.html">Payments</a> •
+        <a href="grid and maintenance.html">Grid and maintenance</a> • <a href="contact.html">Contacts</a> •
+        <a href="staff and control.html">Staff and Control Pannel</a>
+      </div>
+      <p class="footer-copy">Platform Powered by EDSA ICT. Developed by Students of Limkokwing, DIT1101 GROUP 4 — Capstone Project.</p>
+    </div>
+  </footer>
+  <script src="Javascript/payment.js"></script>
+</body>
+</html>
