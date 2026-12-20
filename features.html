@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDSA PowerPulse — Features</title>
+  <link rel="stylesheet" href="CSS/features.css">
+</head>
+<body>
+  <div class="alert-banner">CLOSED-LOOP WEB SYSTEM — All Alerts, Ticket Replies &amp; Receipts Happen Directly Inside EDSA PowerPulse</div>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="index.html" class="brand"><span class="brand-icon" aria-hidden="true">⚡</span><span class="brand-name">EDSA PowerPulse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html" class="active">Features</a></li>
+        <li><a href="payment.html">Payments</a></li>
+        <li><a href="grid and maintenance.html">Grid and maintenance</a></li>
+        <li><a href="contact.html">Contacts</a></li>
+        <li><a href="staff and control.html" class="btn-staff">Staff and Control Pannel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Priority Grid Tiers &amp; Household Tools</h1>
+      <p>Visualizing how EDSA protects hospitals, factories, and shared compound households across Sierra Leone.</p>
+      <a href="#bill-splitter" class="btn-hero">Jump to Compound Bill Splitter</a>
+    </div>
+  </section>
+
+  <main class="container section">
+    <h2 class="section-title">EDSA Priority Feeder Tiers (Visual Showcase)</h2>
+    <div class="cards-3">
+      <article class="card">
+        <img src="images/img2.jpeg" alt="Connaught Hospital Tier 1 Lifeline">
+        <div class="card-body">
+          <span class="pill pill-blue">TIER 1 — LIFELINE</span>
+          <h3>Hospitals &amp; Emergency</h3>
+          <p>Connaught Hospital &amp; referral centers receive protected uninterrupted supply.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/img10.jpeg" alt="Industrial and commercial feeder hub">
+        <div class="card-body">
+          <span class="pill pill-amber">TIER 2/3 — INDUSTRIAL</span>
+          <h3>Factories &amp; Commercial Hubs</h3>
+          <p>Dedicated 11kV feeders with 2-hour early maintenance advisories.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/img5.jpeg" alt="Residential shared compound meter">
+        <div class="card-body">
+          <span class="pill pill-green">TIER 4 — RESIDENTIAL</span>
+          <h3>Homes &amp; Shared Compounds</h3>
+          <p>15-min cut-off warnings, 2-min surge guard &amp; shared meter bill splitting.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="cards-2 mt-lg">
+      <div class="info-card">
+        <h3>15-Min Pre-Outage &amp; 2-Min Surge Guard</h3>
+        <p>Live top banners and saved-zone alerts warn households 15 minutes before disconnection and hold a 2-minute stabilization notice on power return.</p>
+        <span class="meta-tag">WEB-NATIVE ALERT ENGINE</span>
+      </div>
+      <div class="info-card">
+        <h3>Crowd-Confirmed Street Faults &amp; Ticket Vault</h3>
+        <p>Neighbors confirm downed wires or sparking poles on the same feeder, while every ticket and 20-digit STS token stays saved inside the portal.</p>
+        <span class="meta-tag">CLOSED-LOOP ACCOUNTABILITY</span>
+      </div>
+    </div>
+
+    <section class="splitter-box mt-lg" id="bill-splitter">
+      <div class="splitter-grid">
+        <form class="splitter-form" id="splitterForm">
+          <h2>Compound House "Shared-Meter" Bill &amp; Token Splitter</h2>
+          <p class="muted">Divide shared SLE prepaid meter top-ups fairly among compound households using the same meter box.</p>
+
+          <label for="totalAmount">Total Token / Bill Amount (SLE)</label>
+          <input type="number" id="totalAmount" value="600.00" step="0.01" min="1" required>
+
+          <label for="householdCount">Shared Households in Compound</label>
+          <select id="householdCount">
+            <option value="2">2 Households</option>
+            <option value="3">3 Households</option>
+            <option value="4" selected>4 Households</option>
+            <option value="5">5 Households</option>
+            <option value="6">6 Households</option>
+          </select>
+
+          <button type="submit" class="btn-primary">Calculate Equal Split</button>
+
+          <div class="breakdown-box" id="breakdownBox">
+            <h3>Split Breakdown Summary</h3>
+            <ul id="breakdownList">
+              <li>Household A (2 Rooms): <strong>150.00 SLE</strong> (Paid)</li>
+              <li>Household B (2 Rooms): <strong>150.00 SLE</strong> (Paid)</li>
+              <li>Household C (1 Room): <strong>150.00 SLE</strong> (Pending)</li>
+              <li>Household D (1 Room): <strong>150.00 SLE</strong> (Pending)</li>
+            </ul>
+            <p class="total-allocated" id="totalAllocated">Total Allocated: 600.00 SLE / 600.00 SLE</p>
+          </div>
+        </form>
+
+        <aside class="splitter-aside">
+          <h3>Real-World Compound Meter Setup (Freetown)</h3>
+          <img src="images/img5.jpeg" alt="Real-world compound meter setup in Freetown">
+          <h4>Why Compound Splitting Matters:</h4>
+          <p>Multiple families living in one compound often share prepaid meters on the outer wall. PowerPulse logs each room's contribution and stores the 20-digit STS token receipt where every tenant can verify it.</p>
+          <div class="ledger-note">Transparent Digital Ledger for Tenants &amp; Landlords</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand"><span class="brand-icon" aria-hidden="true">⚡</span><span>EDSA PowerPulse</span></div>
+      <div class="footer-links">
+        <a href="index.html">Home</a> • <a href="features.html">Features</a> • <a href="payment.html">Payments</a> •
+        <a href="grid and maintenance.html">Grid and maintenance</a> • <a href="contact.html">Contacts</a> •
+        <a href="staff and control.html">Staff and Control Pannel</a>
+      </div>
+      <p class="footer-copy">Platform Powered by EDSA ICT. Developed by Students of Limkokwing, DIT1101 GROUP 4 — Capstone Project.</p>
+    </div>
+  </footer>
+  <script src="Javascript/features.js"></script>
+</body>
+</html>
